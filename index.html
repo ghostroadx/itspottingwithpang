@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Raid audits</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{color-scheme:dark;--night:#0a0e17;--panel:#111722;--edge:#333c4c;--edge2:#1c232f;--ink:#eaedf2;
+--ink2:#adb5c3;--ink3:#788190;--link:#9fc7fb;--accent:#4c73a5;--good:#54d8b1;--warn:#e99541;--bad:#d3384e;--bad2:#f2a6a8;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{margin:0;color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+background:radial-gradient(1200px 500px at 15% -10%,#121d30 0%,rgba(10,14,23,0) 60%),var(--night)}
+main{max-width:1120px;margin:0 auto;padding:40px 22px 72px}
+a{color:var(--link);text-decoration:none;text-underline-offset:3px}a:hover{text-decoration:underline}
+.why a,.when a,footer a{text-decoration:underline;text-decoration-color:rgba(159,199,251,.35)}.why a:hover,.when a:hover,footer a:hover{text-decoration-color:var(--link)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:2px}
+.pl{font-weight:600}
+h1{font:600 30px/1.2 var(--sans);color:var(--ink);margin:0;letter-spacing:-.01em}
+.when{color:var(--ink2);margin:10px 0 0;display:flex;gap:18px;flex-wrap:wrap}
+.panel{background:var(--panel);border:1px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 1px var(--edge2),0 10px 30px rgba(0,0,0,.4)}
+.lockout{margin:28px 0 0;padding:14px 18px}
+.boss{display:grid;grid-template-columns:minmax(150px,230px) 1fr auto;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid rgba(51,60,76,.6)}
+.boss:last-child{border-bottom:0}
+.boss .bn{font:500 15px/1.3 var(--sans);color:var(--ink)}
+.pips{display:flex;flex-wrap:wrap;gap:5px}
+.pip{display:inline-block;min-width:34px;height:22px;padding:0 6px;border-radius:3px;font:600 11.5px/22px var(--sans);text-align:center;
+color:var(--bad2);background:rgba(211,56,78,.16);border:1px solid rgba(211,56,78,.5);text-decoration:none}
+.pip.kill{color:#00291e;background:var(--good);border-color:var(--good)}
+.pip:hover{text-decoration:none;filter:brightness(1.2)}
+.boss .res{color:var(--ink2);font-size:14px;white-space:nowrap}
+.boss .res b{color:var(--good);font-weight:600}.boss .res i{font-style:normal;color:var(--bad2);font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:22px 2px 0;font-size:14px;font-weight:500}
+section{margin-top:48px}
+h2{font:600 21px/1.25 var(--sans);color:var(--ink);margin:0;letter-spacing:-.005em}
+h2 small{font:400 14px var(--sans);color:var(--ink2);margin-left:10px;letter-spacing:0}
+.lede{color:var(--ink2);margin:6px 0 16px;max-width:72ch}
+h2+.panel{margin-top:16px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;text-align:left;vertical-align:middle;border-bottom:1px solid rgba(51,60,76,.6);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+th{color:var(--ink2);font-weight:600;font-size:13px;vertical-align:bottom}
+th .t{display:block;font-weight:400;color:var(--ink3);font-size:12px}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+table.grid{table-layout:fixed;min-width:760px}table.grid col.b{width:23%}
+td.cell{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;padding:0}
+td.cell a{display:block;padding:9px 12px;color:var(--ink)}
+td.na{color:var(--ink3);text-align:right}
+tr.by td{color:var(--ink2);font-size:14px;white-space:normal;vertical-align:top;text-align:right}tr.by td:first-child{text-align:left}
+.wrapok{white-space:normal}
+.key{display:flex;gap:18px;flex-wrap:wrap;color:var(--ink2);font-size:14px;margin:12px 4px 0}
+.key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+details{margin-top:14px}summary{cursor:pointer;color:var(--link)}
+details .panel{margin-top:10px}
+.bar{position:relative;height:6px;border-radius:3px;background:rgba(255,255,255,.06);margin-top:6px;min-width:120px}
+.bar span{position:absolute;inset:0 auto 0 0;border-radius:3px}
+.tags{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2)}
+.tags a{white-space:nowrap}
+.tags .m{color:var(--ink3);margin-left:5px}
+.count{font:600 17px/1 var(--sans);color:var(--bad2);font-variant-numeric:tabular-nums}
+.rank{font:600 15px/1 var(--sans);color:var(--ink3);font-variant-numeric:tabular-nums}
+tr.top .rank{color:var(--ink)}
+.score{font-weight:700}
+.warnings{padding:12px 22px;border-left:3px solid var(--bad)}
+.warnings ul{list-style:none;margin:0;padding:0}
+.warnings li{font:400 15px/1.6 var(--sans);color:var(--ink);padding:8px 0;max-width:80ch}
+.warnings li.close{color:var(--ink2)}
+.mvp{margin:18px 0 0;padding:18px 22px 16px;border-color:var(--accent);box-shadow:inset 0 0 0 1px rgba(76,115,165,.25),0 10px 34px rgba(76,130,198,.12)}
+.mvp .k{font:500 13px/1 var(--sans);color:var(--link);margin:0}
+.mvp .nm{font:600 24px/1.25 var(--sans);margin:6px 0 0;letter-spacing:-.01em}
+.mvp .sp{font:400 14px var(--sans);color:var(--ink2);margin-left:10px;letter-spacing:0}
+.mvp .why{margin:6px 0 0;max-width:80ch}
+.mvp .tag{margin:4px 0 0;font:400 15px/1.55 var(--sans);color:var(--ink2)}
+footer{margin-top:56px;color:var(--ink3);font-size:14px}
+.empty{color:var(--ink2);padding:14px 18px}
+@media (max-width:700px){main{padding:24px 14px 56px}h1{font-size:25px}h2{font-size:19px}
+.boss{grid-template-columns:1fr auto;grid-template-areas:"bn res" "pips pips";gap:6px 10px}.boss .bn{grid-area:bn}.boss .pips{grid-area:pips}.boss .res{grid-area:res}.warnings{padding:2px 16px}th,td{padding:8px 9px}.mvp .nm{font-size:21px}.mvp .sp{display:block;margin:2px 0 0}}
+</style></head><body><main><header><h1>Raid audits</h1><p class="when">Every raid the bot has audited, newest first.</p></header><div class="panel lockout"><div class="boss"><span class="bn"><a href="2026-12-13-split-4-week-1-xc4hbj/">Split 4 week 1</a></span><span class="res"><time data-t="1797210189">2026-12-14</time></span><span class="res"><b>9 kills</b>, 16 wipes</span></div></div></main><script>document.querySelectorAll("time[data-t]").forEach(function(t){t.textContent=new Date(1000*t.dataset.t).toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric"});});</script></body></html>
