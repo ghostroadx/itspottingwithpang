@@ -69,6 +69,11 @@ tr.top .rank{color:var(--ink)}
 .mvp .tag{margin:4px 0 0;font:400 15px/1.55 var(--sans);color:var(--ink2)}
 table.cons td.count{font:600 15px/1 var(--sans);color:var(--ink)}table.cons td.count a{color:var(--link)}
 table.cons .tags{min-width:440px;gap:4px 14px}
+details.more{margin:0}details.more summary{list-style:none;cursor:pointer;color:var(--link);display:inline}
+details.more summary::-webkit-details-marker{display:none}details.more summary:hover{text-decoration:underline}
+details.more .o{display:none}details.more[open] .o{display:inline}details.more[open] .c{display:none}
+details.more[open]{flex-basis:100%;display:flex;flex-direction:column}details.more[open] summary{order:2;margin-top:4px}
+details.more .tags{margin-top:4px;min-width:0}
 .notes{list-style:none;margin:0;padding:10px 22px}.notes li{padding:8px 0;max-width:80ch;line-height:1.6}
 .notes li+li{margin-top:2px}
 .mvp.noob{margin-top:12px;border-color:rgba(211,56,78,.7);box-shadow:inset 0 0 0 1px rgba(211,56,78,.18),0 10px 34px rgba(211,56,78,.08)}
