@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-14-g5-hs-zr78mc",
-  "title": "G5 - HS",
-  "code": "ZR78mCn9VAcGDwrq",
-  "start": 1797295687,
-  "kills": 10,
-  "wipes": 12,
-  "score": 70
- },
- {
   "slug": "2026-12-09-na-1st-part-1-kenfirmed-aamnz6",
   "title": "NA 1st Part 1 Kenfirmed",
   "code": "AaMNz6qH8kxcR4Cm",
@@ -61,5 +52,14 @@
   "kills": 10,
   "wipes": 17,
   "score": 66
+ },
+ {
+  "slug": "2026-12-14-g5-hs-zr78mc",
+  "title": "G5 - HS",
+  "code": "ZR78mCn9VAcGDwrq",
+  "start": 1797295687,
+  "kills": 10,
+  "wipes": 12,
+  "score": 70
  }
 ]
