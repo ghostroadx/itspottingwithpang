@@ -27,15 +27,6 @@
   "score": 67
  },
  {
-  "slug": "2026-12-13-g3-gqtxfr",
-  "title": "G3",
-  "code": "gqTXFrcwJ7W46ydz",
-  "start": 1797213047,
-  "kills": 9,
-  "wipes": 19,
-  "score": 63
- },
- {
   "slug": "2026-12-09-na-1st-part-1-kenfirmed-aamnz6",
   "title": "NA 1st Part 1 Kenfirmed",
   "code": "AaMNz6qH8kxcR4Cm",
@@ -61,5 +52,14 @@
   "kills": 11,
   "wipes": 36,
   "score": 69
+ },
+ {
+  "slug": "2026-12-13-g3-gqtxfr",
+  "title": "G3",
+  "code": "gqTXFrcwJ7W46ydz",
+  "start": 1797213047,
+  "kills": 9,
+  "wipes": 19,
+  "score": 63
  }
 ]
