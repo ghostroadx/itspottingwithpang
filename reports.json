@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-09-prog-day-1-jz2zb4",
-  "title": "Prog Day 1",
-  "code": "jZ2zb4dgBkFfCmAv",
-  "start": 1796857027,
-  "kills": 11,
-  "wipes": 36,
-  "score": 69
- },
- {
   "slug": "2026-12-13-g3-gqtxfr",
   "title": "G3",
   "code": "gqTXFrcwJ7W46ydz",
@@ -61,5 +52,14 @@
   "kills": 12,
   "wipes": 60,
   "score": 73
+ },
+ {
+  "slug": "2026-12-09-prog-day-1-jz2zb4",
+  "title": "Prog Day 1",
+  "code": "jZ2zb4dgBkFfCmAv",
+  "start": 1796857027,
+  "kills": 11,
+  "wipes": 36,
+  "score": 69
  }
 ]
