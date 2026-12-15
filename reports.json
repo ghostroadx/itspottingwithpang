@@ -1,13 +1,5 @@
 [
  {
-  "slug": "2026-12-13-split-4-week-1-xc4hbj",
-  "title": "Split 4 week 1",
-  "code": "xc4hbjVtTQZ1GP2m",
-  "start": 1797210189,
-  "kills": 9,
-  "wipes": 16
- },
- {
   "slug": "2026-12-13-g3-gqtxfr",
   "title": "G3",
   "code": "gqTXFrcwJ7W46ydz",
@@ -56,5 +48,14 @@
   "kills": 10,
   "wipes": 17,
   "score": 66
+ },
+ {
+  "slug": "2026-12-13-split-4-week-1-xc4hbj",
+  "title": "Split 4 week 1",
+  "code": "xc4hbjVtTQZ1GP2m",
+  "start": 1797210189,
+  "kills": 9,
+  "wipes": 16,
+  "score": 67
  }
 ]
