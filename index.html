@@ -66,6 +66,9 @@ font:500 14px/20px var(--font-sans);white-space:nowrap;overflow:hidden;text-over
 .main>*{width:100%;max-width:1080px}
 
 /* page header: breadcrumb, title row, tabs */
+.ptop{display:flex;align-items:center;justify-content:space-between;gap:var(--space-md);min-height:36px}
+.kbd{display:inline-flex;align-items:center;height:24px;padding:0 6px;border:1px solid var(--border-default);border-radius:var(--radius-xs);background:var(--bg-subtle);
+color:var(--text-muted);font:500 12px/16px var(--font-mono)}
 .phead{display:flex;flex-direction:column;gap:var(--space-lg)}
 .crumbs{display:flex;align-items:center;gap:var(--space-xs);color:var(--text-muted)}
 .crumbs a{color:var(--text-muted)}.crumbs a:hover{color:var(--text-default)}
@@ -93,6 +96,7 @@ color:var(--on-neutral-subtle);font:500 12px/16px var(--font-sans);letter-spacin
 .badge.danger{background:var(--status-danger-subtle);color:var(--on-danger-subtle)}
 .badge.warning{background:var(--status-warning-subtle);color:var(--on-warning-subtle)}
 .badge.info{background:var(--status-info-subtle);color:var(--on-info-subtle)}
+.badge.accent{background:var(--status-accent-subtle);color:var(--on-accent-subtle)}
 .view{display:flex;flex-direction:column;gap:var(--space-lg)}.js .view:not(.on){display:none}
 .js .view>section,.js .view>.cols,.js .view>.stats,.js .view>.alert{scroll-margin-top:64px}
 
@@ -253,4 +257,123 @@ th:first-child,td:first-child{padding-left:var(--space-md)}th:last-child,td:last
 th,td{padding:var(--space-sm) var(--space-sm)}details.acc>summary{padding:var(--space-sm) var(--space-md)}.list{padding:var(--space-2xs) 0 var(--space-xs)}
 .list li{padding:var(--space-sm) var(--space-md)}.empty{padding:var(--space-xl) var(--space-md)}.tabs{gap:var(--space-md)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-.i-arrow-left{--i:url(icons/arrow-left.svg)}.i-chevron-down{--i:url(icons/chevron-down.svg)}.i-chevron-right{--i:url(icons/chevron-right.svg)}.i-chevron-left{--i:url(icons/chevron-left.svg)}.i-external-link{--i:url(icons/external-link.svg)}.i-download{--i:url(icons/download.svg)}.i-swords{--i:url(icons/swords.svg)}.i-shield{--i:url(icons/shield.svg)}.i-heart-pulse{--i:url(icons/heart-pulse.svg)}.i-info{--i:url(icons/info.svg)}.i-triangle-alert{--i:url(icons/triangle-alert.svg)}.i-circle-check{--i:url(icons/circle-check.svg)}.i-target{--i:url(icons/target.svg)}.i-flame{--i:url(icons/flame.svg)}.i-skull{--i:url(icons/skull.svg)}.i-crown{--i:url(icons/crown.svg)}.i-trophy{--i:url(icons/trophy.svg)}.i-users{--i:url(icons/users.svg)}.i-scroll-text{--i:url(icons/scroll-text.svg)}.i-flask-conical{--i:url(icons/flask-conical.svg)}.i-layout-grid{--i:url(icons/layout-grid.svg)}.i-gem{--i:url(icons/gem.svg)}.i-backpack{--i:url(icons/backpack.svg)}.i-zap{--i:url(icons/zap.svg)}.i-x{--i:url(icons/x.svg)}.i-arrow-down{--i:url(icons/arrow-down.svg)}.i-arrow-up{--i:url(icons/arrow-up.svg)}.i-chevrons-up-down{--i:url(icons/chevrons-up-down.svg)}.i-map{--i:url(icons/map.svg)}.i-calendar{--i:url(icons/calendar.svg)}.i-clock{--i:url(icons/clock.svg)}.i-chart-no-axes-column{--i:url(icons/chart-no-axes-column.svg)}.i-star{--i:url(icons/star.svg)}.i-filter{--i:url(icons/filter.svg)}</style></head><body class="app"><aside class="side"><a class="brand" href="./"><span class="mark"><i class="ic i-swords" aria-hidden="true"></i></span><span>Raid reports</span></a><nav class="snav" aria-label="Pages"><a class="nitem" href="./" aria-current="page"><i class="ic i-scroll-text" aria-hidden="true"></i><span>Reports</span></a></nav></aside><main class="main"><header class="phead"><div class="trow"><div><h1>Raid reports</h1><p class="psub">Every raid the bot has audited, newest first.</p></div></div></header><section class="card"><div class="scroll"><table><thead><tr><th>Raid</th><th>Date</th><th class="n">Kills</th><th class="n">Wipes</th><th class="n">Score<span class="t">of 100</span></th></tr></thead><tbody><tr><td><a href="2026-12-14-split-6-week-1-gwxl6t/">Split 6 Week 1</a></td><td><time data-t="1797298614">2026-12-15</time></td><td class="n">10</td><td class="n">17</td><td class="n"><span class="badge num warning">66</span></td></tr><tr><td><a href="2026-12-14-g5-hs-zr78mc/">G5 - HS</a></td><td><time data-t="1797295687">2026-12-15</time></td><td class="n">10</td><td class="n">12</td><td class="n"><span class="badge num success">70</span></td></tr><tr><td><a href="2026-12-13-g3-gqtxfr/">G3</a></td><td><time data-t="1797213047">2026-12-14</time></td><td class="n">9</td><td class="n">19</td><td class="n"><span class="badge num warning">63</span></td></tr><tr><td><a href="2026-12-13-split-4-week-1-xc4hbj/">Split 4 week 1</a></td><td><time data-t="1797210189">2026-12-14</time></td><td class="n">9</td><td class="n">16</td><td class="n"><span class="badge num warning">67</span></td></tr><tr><td><a href="2026-12-09-prog-day-1-qlmczx/">Prog day 1</a></td><td><time data-t="1796857215">2026-12-09</time></td><td class="n">12</td><td class="n">60</td><td class="n"><span class="badge num success">73</span></td></tr><tr><td><a href="2026-12-09-na-1st-part-1-kenfirmed-aamnz6/">NA 1st Part 1 Kenfirmed</a></td><td><time data-t="1796857215">2026-12-09</time></td><td class="n">12</td><td class="n">42</td><td class="n"><span class="badge num success">71</span></td></tr><tr><td><a href="2026-12-09-prog-day-1-jz2zb4/">Prog Day 1</a></td><td><time data-t="1796857027">2026-12-09</time></td><td class="n">11</td><td class="n">36</td><td class="n"><span class="badge num warning">69</span></td></tr></tbody></table></div></section></main><script>document.querySelectorAll("time[data-t]").forEach(function(t){t.textContent=new Date(1000*t.dataset.t).toLocaleDateString(undefined,{weekday:"short",year:"numeric",month:"short",day:"numeric"});});</script></body></html>
+.i-arrow-left{--i:url(icons/arrow-left.svg)}.i-chevron-down{--i:url(icons/chevron-down.svg)}.i-chevron-right{--i:url(icons/chevron-right.svg)}.i-chevron-left{--i:url(icons/chevron-left.svg)}.i-external-link{--i:url(icons/external-link.svg)}.i-download{--i:url(icons/download.svg)}.i-swords{--i:url(icons/swords.svg)}.i-shield{--i:url(icons/shield.svg)}.i-heart-pulse{--i:url(icons/heart-pulse.svg)}.i-info{--i:url(icons/info.svg)}.i-triangle-alert{--i:url(icons/triangle-alert.svg)}.i-circle-check{--i:url(icons/circle-check.svg)}.i-target{--i:url(icons/target.svg)}.i-flame{--i:url(icons/flame.svg)}.i-skull{--i:url(icons/skull.svg)}.i-crown{--i:url(icons/crown.svg)}.i-trophy{--i:url(icons/trophy.svg)}.i-users{--i:url(icons/users.svg)}.i-scroll-text{--i:url(icons/scroll-text.svg)}.i-flask-conical{--i:url(icons/flask-conical.svg)}.i-layout-grid{--i:url(icons/layout-grid.svg)}.i-gem{--i:url(icons/gem.svg)}.i-backpack{--i:url(icons/backpack.svg)}.i-zap{--i:url(icons/zap.svg)}.i-x{--i:url(icons/x.svg)}.i-arrow-down{--i:url(icons/arrow-down.svg)}.i-arrow-up{--i:url(icons/arrow-up.svg)}.i-chevrons-up-down{--i:url(icons/chevrons-up-down.svg)}.i-map{--i:url(icons/map.svg)}.i-calendar{--i:url(icons/calendar.svg)}.i-clock{--i:url(icons/clock.svg)}.i-chart-no-axes-column{--i:url(icons/chart-no-axes-column.svg)}.i-star{--i:url(icons/star.svg)}.i-filter{--i:url(icons/filter.svg)}.i-search{--i:url(icons/search.svg)}.i-user{--i:url(icons/user.svg)}.i-arrow-right{--i:url(icons/arrow-right.svg)}</style><style>
+.rsearch{position:relative;max-width:560px}
+.field{display:flex;align-items:center;gap:var(--space-sm);height:var(--control-height-md);padding:0 var(--control-pad-sm);background:var(--bg-surface);
+border:1px solid var(--border-control);border-radius:var(--radius-sm)}
+.field:hover{border-color:var(--border-control-hover)}.field:focus-within{border-color:var(--border-selected);box-shadow:0 0 0 1px var(--border-selected)}
+.field .ic{width:20px;height:20px;color:var(--icon-muted)}
+.field input{all:unset;flex:1;min-width:0;color:var(--text-default);font:400 16px/24px var(--font-sans)}.field input::placeholder{color:var(--text-subtle)}
+.rq-list{position:absolute;z-index:40;left:0;right:0;top:calc(100% + 6px);max-height:360px;overflow-y:auto;padding:var(--space-xs);background:var(--bg-raised);
+border:1px solid var(--border-default);border-radius:var(--radius-md);box-shadow:var(--elev-med)}
+.rq-list[hidden]{display:none}
+.rq-item{display:flex;align-items:center;gap:var(--space-sm);min-height:44px;padding:6px var(--space-sm);border-radius:var(--radius-sm);cursor:pointer}
+.rq-item[aria-selected=true]{background:var(--bg-selected)}.rq-item:hover{background:var(--bg-hover)}
+.rq-item b{font-weight:500}.rq-item span{color:var(--text-subtle);font-size:12px;line-height:16px;margin-left:auto;white-space:nowrap}
+.rq-none{padding:var(--space-md);color:var(--text-muted)}
+.rhead{display:flex;align-items:flex-start;gap:var(--space-md);padding:var(--space-lg) var(--space-xl) 0}
+.rhead>div{flex:1;min-width:0}
+.rhead h2{margin:0;font:600 24px/32px var(--font-sans);letter-spacing:-.36px}
+.rhead p{margin:var(--space-2xs) 0 0;color:var(--text-muted);font-size:16px;line-height:24px}
+.rhead .hon{display:flex;flex-wrap:wrap;gap:var(--space-xs);margin-top:var(--space-sm)}
+.xbtn{all:unset;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--radius-sm);color:var(--icon-default);cursor:pointer}
+.xbtn:hover{background:var(--bg-hover)}.xbtn:focus-visible{outline:2px solid var(--border-focus)}
+.rstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-sm);padding:var(--space-lg) var(--space-xl)}
+.rstats .stat{padding:var(--space-md);background:var(--bg-canvas)}
+.rstats .sv{font-size:28px;line-height:36px}
+.spark{display:block;margin-top:var(--space-2xs);overflow:visible}
+.tip{position:fixed;z-index:60;pointer-events:none;padding:8px 12px;border-radius:var(--radius-xs);background:var(--bg-inverse);color:var(--text-inverse);
+font:500 12px/16px var(--font-sans);white-space:nowrap;transform:translate(-50%,calc(-100% - 10px))}
+.tip[hidden]{display:none}
+@media (max-width:900px){.rstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.rhead{padding:var(--space-md) var(--space-md) 0}.rstats{padding:var(--space-md)}}
+</style></head><body class="app"><aside class="side"><a class="brand" href="./"><span class="mark"><i class="ic i-swords" aria-hidden="true"></i></span><span>Raid reports</span></a><nav class="snav" aria-label="Pages"><a class="nitem" href="./" aria-current="page"><i class="ic i-scroll-text" aria-hidden="true"></i><span>Reports</span></a></nav></aside><main class="main"><header class="phead"><div class="trow"><div><h1>Raid reports</h1><p class="psub">Every raid the bot has audited, newest first. Search a raider to see them across every raid.</p></div></div><div class="rsearch"><label class="field"><i class="ic i-search" aria-hidden="true"></i><input id="rq" type="text" role="combobox" aria-expanded="false" aria-controls="rq-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Find a raider" aria-label="Find a raider" disabled></label><div id="rq-list" class="rq-list" role="listbox" hidden></div></div></header><div id="rh" hidden></div><section class="card"><div class="scroll"><table><thead><tr><th>Raid</th><th>Date</th><th class="n">Kills</th><th class="n">Wipes</th><th class="n">Score<span class="t">of 100</span></th></tr></thead><tbody><tr><td><a href="2026-12-14-split-6-week-1-gwxl6t/">Split 6 Week 1</a></td><td><time data-t="1797298614">2026-12-15</time></td><td class="n">10</td><td class="n">17</td><td class="n"><span class="badge num warning">66</span></td></tr><tr><td><a href="2026-12-14-g5-hs-zr78mc/">G5 - HS</a></td><td><time data-t="1797295687">2026-12-15</time></td><td class="n">10</td><td class="n">12</td><td class="n"><span class="badge num success">70</span></td></tr><tr><td><a href="2026-12-13-g3-gqtxfr/">G3</a></td><td><time data-t="1797213047">2026-12-14</time></td><td class="n">9</td><td class="n">19</td><td class="n"><span class="badge num warning">63</span></td></tr><tr><td><a href="2026-12-13-split-4-week-1-xc4hbj/">Split 4 week 1</a></td><td><time data-t="1797210189">2026-12-14</time></td><td class="n">9</td><td class="n">16</td><td class="n"><span class="badge num warning">67</span></td></tr><tr><td><a href="2026-12-09-prog-day-1-qlmczx/">Prog day 1</a></td><td><time data-t="1796857215">2026-12-09</time></td><td class="n">12</td><td class="n">60</td><td class="n"><span class="badge num success">73</span></td></tr><tr><td><a href="2026-12-09-na-1st-part-1-kenfirmed-aamnz6/">NA 1st Part 1 Kenfirmed</a></td><td><time data-t="1796857215">2026-12-09</time></td><td class="n">12</td><td class="n">42</td><td class="n"><span class="badge num success">71</span></td></tr><tr><td><a href="2026-12-09-prog-day-1-jz2zb4/">Prog Day 1</a></td><td><time data-t="1796857027">2026-12-09</time></td><td class="n">11</td><td class="n">36</td><td class="n"><span class="badge num warning">69</span></td></tr></tbody></table></div></section></main><div class="tip" id="tip" role="tooltip" hidden></div><script>(function(){
+'use strict';
+var CLS={Warrior:'#c69b6d',Paladin:'#f48cba',Hunter:'#aad372',Rogue:'#fff468',Priest:'#ffffff',Shaman:'#3690fe',Mage:'#3fc7eb',Warlock:'#8788ee',Druid:'#ff7c0a'};
+var inp=document.getElementById('rq'),list=document.getElementById('rq-list'),box=document.getElementById('rh'),tip=document.getElementById('tip');
+var people={},names=[],sel=0,shown=[];
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function ic(n){return '<i class="ic i-'+n+'" aria-hidden="true"></i>';}
+function kfmt(n){return n>=10000?Math.round(n/1000)+'k':n>=1000?(n/1000).toFixed(1)+'k':String(Math.round(n));}
+function pc(p){if(p==null)return 'var(--text-disabled)';var L=[[25,'#9d9d9d'],[50,'#1eff00'],[75,'#3690fe'],[95,'#bb69ff'],[99,'#ff8000']];for(var i=0;i<L.length;i++)if(p<L[i][0])return L[i][1];return '#e268a8';}
+function day(t){return new Date(1000*t).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});}
+function med(xs){if(!xs.length)return null;var s=xs.slice().sort(function(a,b){return a-b;}),h=s.length>>1;return s.length%2?s[h]:(s[h-1]+s[h])/2;}
+function score(key,q){var w=q.split(/\s+/).filter(Boolean),t=0;for(var i=0;i<w.length;i++){var j=key.indexOf(w[i]);if(j<0)return 0;t+=j===0?3:key.charAt(j-1)===' '?2:1;}return t;}
+fetch('raiders.json?v='+Date.now()).then(function(r){return r.json();}).then(function(H){
+  Object.keys(H).forEach(function(slug){var R=H[slug];R.slug=slug;R.players.forEach(function(p){
+    var x=people[p.n]||(people[p.n]={n:p.n,c:p.c,s:p.s,raids:[]});x.raids.push({R:R,p:p});
+    if(!x.last||R.start>x.last){x.last=R.start;x.c=p.c||x.c;x.s=p.s||x.s;}});});
+  names=Object.keys(people).sort();
+  inp.disabled=false;inp.placeholder='Find a raider ('+names.length+' across '+Object.keys(H).length+' raids)';
+  route();
+}).catch(function(){inp.placeholder='Raider search could not load';});
+function suggest(){
+  var q=inp.value.trim().toLowerCase();
+  if(!q){list.hidden=true;inp.setAttribute('aria-expanded','false');return;}
+  shown=names.map(function(n){return [score(n.toLowerCase(),q),people[n]];}).filter(function(x){return x[0];})
+    .sort(function(a,b){return b[0]-a[0]||b[1].raids.length-a[1].raids.length||(a[1].n<b[1].n?-1:1);}).slice(0,8).map(function(x){return x[1];});
+  if(sel>=shown.length)sel=0;
+  list.innerHTML=shown.length?shown.map(function(x,i){return '<div class="rq-item" role="option" id="rq-'+i+'" data-i="'+i+'" aria-selected="'+(i===sel)+'"><b style="color:'+(CLS[x.c]||'var(--text-default)')+'">'+esc(x.n)+'</b><span>'+esc(x.s)+', '+x.raids.length+' raid'+(x.raids.length>1?'s':'')+'</span></div>';}).join('')
+    :'<div class="rq-none">No raider by that name in these raids.</div>';
+  list.hidden=false;inp.setAttribute('aria-expanded','true');inp.setAttribute('aria-activedescendant',shown.length?'rq-'+sel:'');
+}
+function pick(i){var x=shown[i];if(!x)return;list.hidden=true;inp.value='';location.hash='#r='+encodeURIComponent(x.n);}
+inp.addEventListener('input',function(){sel=0;suggest();});
+inp.addEventListener('keydown',function(e){
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(shown.length){sel=(sel+(e.key==='ArrowDown'?1:shown.length-1))%shown.length;suggest();}}
+  else if(e.key==='Enter'){e.preventDefault();pick(sel);}else if(e.key==='Escape'){list.hidden=true;}});
+list.addEventListener('mousedown',function(e){var it=e.target.closest('[data-i]');if(it){e.preventDefault();pick(+it.getAttribute('data-i'));}});
+document.addEventListener('click',function(e){if(!e.target.closest('.rsearch'))list.hidden=true;if(e.target.closest('[data-close]')){history.pushState(null,'',location.pathname);route();}});
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==inp){e.preventDefault();inp.focus();}});
+window.addEventListener('hashchange',route);
+function spark(rs){                         // parse over the raids, oldest first: muted line, the latest raid marked
+  var pts=rs.filter(function(r){return r.p.pa!=null;});
+  if(pts.length<2)return '';
+  var W=168,H=40,step=(W-8)/(pts.length-1),xy=pts.map(function(r,i){return [4+i*step,4+(H-8)*(1-r.p.pa/100)];});
+  var line=xy.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1);}).join(' '),last=xy[xy.length-1];
+  return '<svg class="spark" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Parse by raid, oldest first: '+pts.map(function(r){return r.p.pa;}).join(', ')+'">'
+    +'<polyline points="'+line+'" fill="none" stroke="#858c90" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'
+    +'<circle cx="'+last[0]+'" cy="'+last[1]+'" r="4" fill="#3a9ad9" stroke="var(--bg-canvas)" stroke-width="2"/>'
+    +xy.map(function(p,i){return '<rect class="hit" x="'+(p[0]-step/2)+'" y="0" width="'+Math.max(step,16)+'" height="'+H+'" fill="transparent" data-tip="'+esc(pts[i].R.title+', '+day(pts[i].R.start)+': parse '+pts[i].p.pa)+'"/>';}).join('')
+    +'</svg>';
+}
+function route(){
+  var m=/^#r=(.+)$/.exec(location.hash),x=m&&people[decodeURIComponent(m[1])];
+  if(!x){box.innerHTML='';box.hidden=true;return;}
+  // One raider can't be in two raids at once: logs that start within 3 hours of each other are the same night logged
+  // twice (Prog Day 1 is part of the Kenfirmed log). Keep the fuller one and name the other under it.
+  var rs=[];
+  x.raids.slice().sort(function(a,b){return a.R.start-b.R.start;}).forEach(function(r){
+    var o=rs.filter(function(k){return Math.abs(k.R.start-r.R.start)<3*3600;})[0];
+    if(!o){r.also=[];rs.push(r);return;}
+    if(r.R.pulls>o.R.pulls){r.also=o.also.concat([o.R]);rs[rs.indexOf(o)]=r;}else o.also.push(r.R);});
+  var newest=rs.slice().reverse();
+  var parses=rs.map(function(r){return r.p.pa;}).filter(function(v){return v!=null;}),mp=med(parses);
+  var ad=rs.reduce(function(n,r){return n+r.p.ad;},0),fg=0,fo=0,dry=0,mvp=0,aw=0;
+  rs.forEach(function(r){if(r.p.fo){fg+=r.p.fg;fo+=r.p.fo;if(!r.p.fg)dry++;}if(r.p.mvp)mvp++;if(r.p.aw)aw++;});
+  var col=CLS[x.c]||'var(--text-default)';
+  var h='<section class="card" aria-label="'+esc(x.n)+' in every raid"><div class="rhead"><div><h2 style="color:'+col+'">'+esc(x.n)+'</h2>'
+    +'<p>'+esc(x.s)+', '+rs.length+' raid'+(rs.length>1?'s':'')+(rs.length>1?', '+day(rs[0].R.start)+' to '+day(rs[rs.length-1].R.start):', '+day(rs[0].R.start))+'</p>'
+    +(mvp||aw?'<p class="hon">'+(mvp?'<span class="badge accent">👑 MVP '+(mvp>1?'×'+mvp:'')+'</span>':'')+(aw?'<span class="badge danger">👴 Old, bald and pathetic '+(aw>1?'×'+aw:'')+'</span>':'')+'</p>':'')
+    +'</div><button class="xbtn" data-close aria-label="Close">'+ic('x')+'</button></div>'
+    +'<div class="rstats">'
+    +'<div class="stat"><p class="sl">Median parse</p><p class="sv" style="color:'+pc(mp)+'">'+(mp==null?'–':+mp.toFixed(1))+'</p>'+(spark(rs)||'<p class="sd">'+(parses.length?'one parsed raid so far':'no ranked kills')+'</p>')+'</div>'
+    +'<div class="stat"><p class="sl">Raids</p><p class="sv">'+rs.length+'</p><p class="sd">regular in '+rs.filter(function(r){return r.p.g;}).length+'</p></div>'
+    +'<div class="stat"><p class="sl">Avoidable deaths</p><p class="sv">'+ad+'</p><p class="sd">'+(ad/rs.length).toFixed(1)+' a raid</p></div>'
+    +'<div class="stat"><p class="sl">Flasked</p><p class="sv">'+(fo?Math.round(100*fg/fo)+'%':'–')+'</p><p class="sd'+(dry?' bad':'')+'">'+(fo?(dry?'no flask at all in '+dry+' raid'+(dry>1?'s':''):fg+' of '+fo+' pulls'):'not judged')+'</p></div>'
+    +'</div><div class="scroll"><table><thead><tr><th>Raid</th><th class="n">Pulls</th><th class="n">Parse</th><th class="n">Deaths</th><th class="n">Avoidable<span class="t">deaths</span></th>'
+    +'<th class="n">Avoidable<span class="t">damage</span></th><th class="n">Flask</th><th class="n">Bare<span class="t">enchants</span></th><th class="n">Noob<span class="t">board</span></th><th class="n">Raid<span class="t">score</span></th></tr></thead><tbody>'
+    +newest.map(function(r){var p=r.p,R=r.R,fl=p.fo?(p.fg+'/'+p.fo):'–',ft=!p.fo?'':!p.fg?'danger':p.fg<p.fo?'warning':'';
+      return '<tr><td class="wrapok"><a href="'+R.slug+'/#v=raiders&amp;p='+encodeURIComponent(x.n)+'">'+esc(R.title)+'</a>'+(p.mvp?' 👑':'')+(p.aw?' 👴':'')+'<span class="sub">'+day(R.start)+', '+R.kills+' of '+(R.of||13)+' bosses'+(r.also.length?'; also logged as '+r.also.map(function(o){return esc(o.title);}).join(', '):'')+'</span></td>'
+        +'<td class="n">'+p.p+'</td><td class="n"><span style="color:'+pc(p.pa)+';font-weight:500">'+(p.pa==null?'–':p.pa)+'</span></td><td class="n">'+p.d+'</td>'
+        +'<td class="n">'+(p.ad?'<span class="badge danger">'+p.ad+'</span>':'0')+'</td><td class="n">'+kfmt(p.dm)+'</td>'
+        +'<td class="n">'+(ft?'<span class="badge '+ft+'">'+fl+'</span>':fl)+'</td><td class="n">'+(p.b==null?'–':p.b?'<span class="badge warning">'+p.b+'</span>':'0')+'</td>'
+        +'<td class="n">'+(p.rk?'#'+p.rk+' of '+R.nr:'<span class="z">–</span>')+'</td><td class="n">'+(R.score||'–')+'</td></tr>';}).join('')
+    +'</tbody></table></div><div class="cfoot">Each raid opens on this raider\'s sheet. Bare enchants: pieces with none in at least half their pulls.</div></section>';
+  box.innerHTML=h;box.hidden=false;document.title=x.n+', every raid';
+}
+box.addEventListener('mousemove',function(e){var t=e.target.closest('[data-tip]');if(!t){tip.hidden=true;return;}var r=t.getBoundingClientRect();
+  tip.textContent=t.getAttribute('data-tip');tip.style.left=(r.left+r.width/2)+'px';tip.style.top=r.top+'px';tip.hidden=false;});
+box.addEventListener('mouseleave',function(){tip.hidden=true;});
+document.querySelectorAll('time[data-t]').forEach(function(t){t.textContent=new Date(1000*t.dataset.t).toLocaleDateString(undefined,{weekday:'short',year:'numeric',month:'short',day:'numeric'});});
+})();</script></body></html>
