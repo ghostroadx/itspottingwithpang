@@ -1,13 +1,5 @@
 [
  {
-  "slug": "2026-12-13-g3-gqtxfr",
-  "title": "G3",
-  "code": "gqTXFrcwJ7W46ydz",
-  "start": 1797213047,
-  "kills": 9,
-  "wipes": 19
- },
- {
   "slug": "2026-12-09-prog-day-1-jz2zb4",
   "title": "Prog Day 1",
   "code": "jZ2zb4dgBkFfCmAv",
@@ -57,5 +49,14 @@
   "kills": 9,
   "wipes": 16,
   "score": 67
+ },
+ {
+  "slug": "2026-12-13-g3-gqtxfr",
+  "title": "G3",
+  "code": "gqTXFrcwJ7W46ydz",
+  "start": 1797213047,
+  "kills": 9,
+  "wipes": 19,
+  "score": 63
  }
 ]
