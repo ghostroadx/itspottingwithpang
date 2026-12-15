@@ -1,13 +1,5 @@
 [
  {
-  "slug": "2026-12-13-split-4-week-1-xc4hbj",
-  "title": "Split 4 week 1",
-  "code": "xc4hbjVtTQZ1GP2m",
-  "start": 1797210189,
-  "kills": 9,
-  "wipes": 16
- },
- {
   "slug": "2026-12-09-na-1st-part-1-kenfirmed-aamnz6",
   "title": "NA 1st Part 1 Kenfirmed",
   "code": "AaMNz6qH8kxcR4Cm",
@@ -38,5 +30,13 @@
   "start": 1797213047,
   "kills": 9,
   "wipes": 19
+ },
+ {
+  "slug": "2026-12-13-split-4-week-1-xc4hbj",
+  "title": "Split 4 week 1",
+  "code": "xc4hbjVtTQZ1GP2m",
+  "start": 1797210189,
+  "kills": 9,
+  "wipes": 16
  }
 ]
