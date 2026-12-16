@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-13-g3-gqtxfr",
-  "title": "G3",
-  "code": "gqTXFrcwJ7W46ydz",
-  "start": 1797213047,
-  "kills": 9,
-  "wipes": 19,
-  "score": 64
- },
- {
   "slug": "2026-12-14-g5-hs-zr78mc",
   "title": "G5 - HS",
   "code": "ZR78mCn9VAcGDwrq",
@@ -70,5 +61,14 @@
   "kills": 9,
   "wipes": 16,
   "score": 69
+ },
+ {
+  "slug": "2026-12-13-g3-gqtxfr",
+  "title": "G3",
+  "code": "gqTXFrcwJ7W46ydz",
+  "start": 1797213047,
+  "kills": 9,
+  "wipes": 19,
+  "score": 64
  }
 ]
