@@ -45,15 +45,6 @@
   "score": 73
  },
  {
-  "slug": "2026-12-09-prog-day-1-qlmczx",
-  "title": "Prog day 1",
-  "code": "qLMCzXfnkFtmJZ6d",
-  "start": 1796857215,
-  "kills": 12,
-  "wipes": 60,
-  "score": 76
- },
- {
   "slug": "2026-12-09-na-1st-part-1-kenfirmed-aamnz6",
   "title": "NA 1st Part 1 Kenfirmed",
   "code": "AaMNz6qH8kxcR4Cm",
@@ -70,5 +61,14 @@
   "kills": 13,
   "wipes": 7,
   "score": 84
+ },
+ {
+  "slug": "2026-12-09-prog-day-1-qlmczx",
+  "title": "Prog day 1",
+  "code": "qLMCzXfnkFtmJZ6d",
+  "start": 1796857215,
+  "kills": 12,
+  "wipes": 60,
+  "score": 76
  }
 ]
