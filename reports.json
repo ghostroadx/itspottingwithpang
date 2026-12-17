@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-14-g5-hs-zr78mc",
-  "title": "G5 - HS",
-  "code": "ZR78mCn9VAcGDwrq",
-  "start": 1797295687,
-  "kills": 10,
-  "wipes": 12,
-  "score": 76
- },
- {
   "slug": "2026-12-14-split-6-week-1-gwxl6t",
   "title": "Split 6 Week 1",
   "code": "gwXL6ty41pxvn9rY",
@@ -88,5 +79,14 @@
   "kills": 9,
   "wipes": 19,
   "score": 69
+ },
+ {
+  "slug": "2026-12-14-g5-hs-zr78mc",
+  "title": "G5 - HS",
+  "code": "ZR78mCn9VAcGDwrq",
+  "start": 1797295687,
+  "kills": 10,
+  "wipes": 12,
+  "score": 76
  }
 ]
