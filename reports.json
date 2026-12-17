@@ -18,15 +18,6 @@
   "score": 85
  },
  {
-  "slug": "2026-12-15-g1-dqrkgg",
-  "title": "G1",
-  "code": "DQRKGgb23ChF7Hpf",
-  "start": 1797383012,
-  "kills": 13,
-  "wipes": 7,
-  "score": 88
- },
- {
   "slug": "2026-12-09-prog-day-1-qlmczx",
   "title": "Prog day 1",
   "code": "qLMCzXfnkFtmJZ6d",
@@ -88,5 +79,14 @@
   "kills": 10,
   "wipes": 17,
   "score": 69
+ },
+ {
+  "slug": "2026-12-15-g1-dqrkgg",
+  "title": "G1",
+  "code": "DQRKGgb23ChF7Hpf",
+  "start": 1797383012,
+  "kills": 13,
+  "wipes": 7,
+  "score": 88
  }
 ]
