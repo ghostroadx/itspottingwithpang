@@ -63,15 +63,6 @@
   "score": 69
  },
  {
-  "slug": "2026-12-15-g1-dqrkgg",
-  "title": "G1",
-  "code": "DQRKGgb23ChF7Hpf",
-  "start": 1797383012,
-  "kills": 13,
-  "wipes": 7,
-  "score": 88
- },
- {
   "slug": "2026-12-16-week-2-20m-rfgj13",
   "title": "Week 2 20m",
   "code": "RFGj13YNTQwat2Hb",
@@ -88,5 +79,14 @@
   "kills": 13,
   "wipes": 0,
   "score": 85
+ },
+ {
+  "slug": "2026-12-15-g1-dqrkgg",
+  "title": "G1",
+  "code": "DQRKGgb23ChF7Hpf",
+  "start": 1797383012,
+  "kills": 13,
+  "wipes": 7,
+  "score": 88
  }
 ]
