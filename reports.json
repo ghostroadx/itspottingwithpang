@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-16-wk2g2-zvhgzn",
-  "title": "wk2g2",
-  "code": "zVhgZNQ3JcHnvyaC",
-  "start": 1797469473,
-  "kills": 13,
-  "wipes": 0,
-  "score": 84
- },
- {
   "slug": "2026-12-17-hyjal-summit-wa7czc",
   "title": "Hyjal Summit",
   "code": "wA7CzcnbZJjDFpqm",
@@ -106,5 +97,14 @@
   "kills": 13,
   "wipes": 0,
   "score": 88
+ },
+ {
+  "slug": "2026-12-16-wk2g2-zvhgzn",
+  "title": "wk2g2",
+  "code": "zVhgZNQ3JcHnvyaC",
+  "start": 1797469473,
+  "kills": 13,
+  "wipes": 0,
+  "score": 85
  }
 ]
