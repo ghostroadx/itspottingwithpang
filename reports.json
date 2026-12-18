@@ -1,14 +1,5 @@
 [
  {
-  "slug": "2026-12-17-hyjal-summit-wa7czc",
-  "title": "Hyjal Summit",
-  "code": "wA7CzcnbZJjDFpqm",
-  "start": 1797557927,
-  "kills": 13,
-  "wipes": 3,
-  "score": 86
- },
- {
   "slug": "2026-12-17-123123-v2nmby",
   "title": "123123",
   "code": "v2NMBYVqTcnrCA9f",
@@ -106,5 +97,14 @@
   "kills": 13,
   "wipes": 0,
   "score": 85
+ },
+ {
+  "slug": "2026-12-17-hyjal-summit-wa7czc",
+  "title": "Hyjal Summit",
+  "code": "wA7CzcnbZJjDFpqm",
+  "start": 1797557927,
+  "kills": 13,
+  "wipes": 3,
+  "score": 86
  }
 ]
