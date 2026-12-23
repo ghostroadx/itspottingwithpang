@@ -117,15 +117,6 @@
   "score": 90
  },
  {
-  "slug": "2026-12-22-g1-12-22-296j4d",
-  "title": "G1 - 12/22",
-  "code": "296j4dFz8xtAZcqJ",
-  "start": 1797987169,
-  "kills": 13,
-  "wipes": 3,
-  "score": 90
- },
- {
   "slug": "2026-12-22-g2-rly679",
   "title": "G2",
   "code": "rLy679JqZAFGHk3C",
@@ -133,5 +124,14 @@
   "kills": 13,
   "wipes": 0,
   "score": 91
+ },
+ {
+  "slug": "2026-12-22-g1-12-22-296j4d",
+  "title": "G1 - 12/22",
+  "code": "296j4dFz8xtAZcqJ",
+  "start": 1797987169,
+  "kills": 13,
+  "wipes": 3,
+  "score": 90
  }
 ]
